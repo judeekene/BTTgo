@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "authorized_devices": [],
+  "revoked_devices": [],
+  "notes": "Managed by Master Administrator. Add Hardware Device Keys to authorized_devices or revoked_devices and commit to GitHub Pages."
+}
